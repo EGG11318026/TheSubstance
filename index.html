@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>懼裂 THE SUBSTANCE | 官方電影介紹</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts: Noto Sans TC 與 Oswald (呈現海報般極具衝擊力的無襯線標題) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <!-- 引入 FontAwesome 圖示庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+                        display: ['Oswald', 'Noto Sans TC', 'sans-serif'],
+                    },
+                    colors: {
+                        activator: '#ccff00', // 電影中「啟動劑」的標誌性螢光黃綠
+                        crimson: '#e11d48',   // 電影中的血紅與霓虹粉
+                        clinical: '#f4f4f5',  // 臨床浴室磁磚白
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 自訂滾動條與微調細節 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ccff00;
+        }
+        .text-glow {
+            text-shadow: 0 0 25px rgba(204, 255, 0, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-activator selection:text-zinc-950">
+
+    <!-- 頂部導覽列 -->
+    <nav class="fixed top-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo 標誌 -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <span class="w-3 h-3 rounded-full bg-activator group-hover:animate-ping"></span>
+                    <span class="font-display text-2xl tracking-wider text-white uppercase">THE SUBSTANCE</span>
+                    <span class="text-xs font-bold px-2 py-0.5 rounded bg-zinc-800 text-activator border border-activator/30">懼裂</span>
+                </a>
+                
+                <!-- 桌面版導覽連結 -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#synopsis" class="text-zinc-300 hover:text-activator transition">劇情簡介</a>
+                    <a href="#trailer" class="text-zinc-300 hover:text-activator transition">官方預告</a>
+                    <a href="#cast" class="text-zinc-300 hover:text-activator transition">演員陣容</a>
+                    <a href="#gallery" class="text-zinc-300 hover:text-activator transition">劇照藝廊</a>
+                    <a href="#info" class="text-zinc-300 hover:text-activator transition">電影與音樂資訊</a>
+                </div>
+
+                <!-- 行動版選單按鈕 -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-800 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 行動版下拉選單 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-zinc-900 border-b border-zinc-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#synopsis" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-300 hover:bg-zinc-800 hover:text-activator">劇情簡介</a>
+            <a href="#trailer" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-300 hover:bg-zinc-800 hover:text-activator">官方預告</a>
+            <a href="#cast" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-300 hover:bg-zinc-800 hover:text-activator">演員陣容</a>
+            <a href="#gallery" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-300 hover:bg-zinc-800 hover:text-activator">劇照藝廊</a>
+            <a href="#info" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-300 hover:bg-zinc-800 hover:text-activator">電影與音樂資訊</a>
+        </div>
+    </nav>
+
+    <!-- Hero 主視覺區塊 (包含電影海報與核心標語) -->
+    <header class="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden border-b border-zinc-800/80">
+        <!-- 背景氛圍光暈 -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-activator/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-crimson/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- 左側：電影核心資訊 -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-700 text-xs font-semibold tracking-wider text-activator uppercase">
+                        <i class="fas fa-award"></i> 2024 坎城影展 最佳劇本獎得主
+                    </div>
+                    
+                    <div>
+                        <h1 class="font-display text-6xl sm:text-7xl md:text-8xl font-bold tracking-tight text-white uppercase leading-none">
+                            THE SUBSTANCE
+                        </h1>
+                        <h2 class="text-3xl sm:text-4xl font-black text-activator tracking-widest mt-2 text-glow">
+                            懼 裂
+                        </h2>
+                    </div>
+
+                    <p class="text-lg sm:text-xl text-zinc-300 font-light tracking-wide max-w-2xl mx-auto lg:mx-0">
+                        「你曾夢想過成為更年輕、更漂亮、更完美的自己嗎？」<br>
+                        <span class="text-sm text-zinc-400 mt-1 block">記住唯一規則：你們是一體的，每七天必須準時切換。</span>
+                    </p>
+
+                    <!-- 快速標籤 -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-3 text-xs sm:text-sm font-medium text-zinc-300">
+                        <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800">恐怖 / 驚悚 / 肉體恐怖</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800">片長 141 分鐘</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800">2024.05.19 全球首映</span>
+                    </div>
+
+                    <!-- 行動呼籲按鈕 -->
+                    <div class="pt-4 flex flex-wrap justify-center lg:justify-start gap-4">
+                        <a href="#trailer" class="px-7 py-3.5 rounded-xl bg-activator text-zinc-950 font-bold text-base hover:bg-lime-300 transition shadow-lg shadow-activator/20 flex items-center gap-2">
+                            <i class="fas fa-play"></i> 觀看官方預告片
+                        </a>
+                        <a href="#synopsis" class="px-7 py-3.5 rounded-xl bg-zinc-900 text-white font-semibold text-base border border-zinc-700 hover:border-zinc-500 hover:bg-zinc-800 transition flex items-center gap-2">
+                            <i class="fas fa-book-open"></i> 探索故事大綱
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 右側：官方電影海報展示 -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative group w-full max-w-[360px] sm:max-w-[400px]">
+                        <!-- 海報外框光影 -->
+                        <div class="absolute -inset-1 bg-gradient-to-tr from-crimson via-activator to-white rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
+                        
+                        <!-- 海報本體容器 (重現電影海報極簡白磁磚與縫線美學，並附有官方海報圖源與備援) -->
+                        <div class="relative rounded-2xl overflow-hidden bg-zinc-100 border border-zinc-700 shadow-2xl aspect-[2/3]">
+                            <img 
+                                src="https://image.tmdb.org/t/p/original/lqoMzCcZYEFK729d6qzt349fB4o.jpg" 
+                                alt="《懼裂》The Substance 官方電影海報" 
+                                class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-700"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x900/f4f4f5/18181b?text=THE+SUBSTANCE%0A%E6%87%BC%E8%A3%82+%E5%AE%98%E6%96%B9%E6%B5%B7%E5%A0%B1';"
+                            >
+                            <!-- 海報懸浮資訊標籤 -->
+                            <div class="absolute bottom-3 right-3 bg-zinc-950/85 backdrop-blur-sm text-activator text-xs font-bold px-3 py-1.5 rounded-lg border border-zinc-700">
+                                OFFICIAL POSTER
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- 劇情簡介區塊 (無劇透精煉版，嚴格控制於 100~180 字內) -->
+    <section id="synopsis" class="py-20 bg-zinc-900/50 border-b border-zinc-800/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-activator text-xs font-bold tracking-widest uppercase">SYNOPSIS</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">劇情簡介</h2>
+                <div class="w-16 h-1 bg-activator mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 sm:p-10 shadow-xl relative overflow-hidden">
+                <!-- 裝飾性背景標號 -->
+                <div class="absolute -right-6 -top-8 font-display text-9xl text-zinc-900 font-bold select-none pointer-events-none">
+                    503
+                </div>
+                
+                <div class="relative z-10 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-950/60 border border-emerald-700/50 text-emerald-400 text-xs font-medium">
+                        <i class="fas fa-shield-alt"></i> 無劇透安全閱讀區
+                    </div>
+                    
+                    <!-- 精煉後的劇情介紹 (約 158 字，完整涵蓋開端與核心設定，絕無後期與結局劇透) -->
+                    <p class="text-zinc-200 text-lg sm:text-xl leading-relaxed font-normal tracking-wide">
+                        好萊塢昔日巨星伊莉莎白·史巴克在五十歲生日當天，因年齡遭製作人無情撤換節目主持棒。陷入低潮的她意外獲得神秘黑市精華素「完美物質」，號稱能釋放「更年輕、更漂亮、更完美」的自己。注射後，名為「蘇」的年輕分身從她背脊誕生。兩人形成共生關係，必須嚴格遵守每七天輪流切換意識的鐵則——然而，當慾望與虛榮打破平衡，代價將超乎想像。
+                    </p>
+
+                    <!-- 核心規則提示卡 -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-zinc-800/80">
+                        <div class="bg-zinc-900/80 p-4 rounded-xl border border-zinc-800">
+                            <div class="text-activator font-bold text-sm mb-1">01. 啟動共生</div>
+                            <p class="text-xs text-zinc-400">一次性精華素激活 DNA，分裂出更完美的年輕肉體。</p>
+                        </div>
+                        <div class="bg-zinc-900/80 p-4 rounded-xl border border-zinc-800">
+                            <div class="text-activator font-bold text-sm mb-1">02. 七日輪替</div>
+                            <p class="text-xs text-zinc-400">母體與他體每七天必須準時切換意識，不得逾時。</p>
+                        </div>
+                        <div class="bg-zinc-900/80 p-4 rounded-xl border border-zinc-800">
+                            <div class="text-crimson font-bold text-sm mb-1">03. 記住你們是一體</div>
+                            <p class="text-xs text-zinc-400">沒有例外，一旦破壞時間平衡將引發不可逆的後果。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 官方預告片區塊 -->
+    <section id="trailer" class="py-20 border-b border-zinc-800/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-activator text-xs font-bold tracking-widest uppercase">OFFICIAL TRAILER</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">官方預告片</h2>
+                </div>
+                <p class="text-sm text-zinc-400">MUBI 官方釋出預告片 · 建議開啟音效體驗震撼節奏</p>
+            </div>
+
+            <!-- 響應式 16:9 影片播放器容器 -->
+            <div class="relative rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-2xl aspect-video group">
+                <iframe 
+                    id="trailer-iframe"
+                    class="w-full h-full"
+                    src="https://www.youtube.com/embed/LNlrGhBpYjc?rel=0" 
+                    title="The Substance | Official Trailer | MUBI" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- 預告片備用切換按鈕 (若網路環境限制特定 YouTube 來源時可切換) -->
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-zinc-400">
+                <span>導演：柯洛里·法吉特 (Coralie Fargeat)</span>
+                <div class="flex gap-2">
+                    <button onclick="switchTrailer('LNlrGhBpYjc')" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition">
+                        <i class="fas fa-film mr-1 text-activator"></i> 正式預告版
+                    </button>
+                    <button onclick="switchTrailer('bbCs5-sd288')" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition">
+                        <i class="fas fa-bolt mr-1 text-crimson"></i> 前導Teaser版
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 演員介紹區塊 -->
+    <section id="cast" class="py-20 bg-zinc-900/40 border-b border-zinc-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-activator text-xs font-bold tracking-widest uppercase">CAST & CHARACTERS</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">演員陣容</h2>
+                <p class="text-zinc-400 text-sm mt-2 max-w-xl mx-auto">網羅金球獎影后黛咪·摩爾、新生代女星瑪格麗特·庫利與實力派男星丹尼斯·奎德同台飆戲</p>
+            </div>
+
+            <!-- 三位主要演員視覺卡片網格 (置入提供之三位主演照片) -->
+            <div id="featured-cast-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-12">
+                <!-- 主演卡片將由 JS 載入 -->
+            </div>
+
+            <!-- 其他演員純文字名單區塊 (無圖片佔位，以精緻排版呈現) -->
+            <div class="max-w-5xl mx-auto pt-8 border-t border-zinc-800/80">
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-activator"></span>
+                    <h3 class="text-sm font-bold tracking-wider text-zinc-300 uppercase">其他演出陣容 · FULL CAST</h3>
+                </div>
+                <div id="supporting-cast-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- 其他演員純文字卡片將由 JS 載入 -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery 劇照藝廊區塊 -->
+    <section id="gallery" class="py-20 border-b border-zinc-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-activator text-xs font-bold tracking-widest uppercase">VISUAL GALLERY</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">劇照與視覺美學</h2>
+                </div>
+                <p class="text-sm text-zinc-400">點擊任意劇照可放大檢視高畫質細節</p>
+            </div>
+
+            <!-- 劇照網格 -->
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 劇照卡片由 JS 渲染 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 電影詳細資訊與原聲帶音樂區塊 -->
+    <section id="info" class="py-20 bg-zinc-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                
+                <!-- 左側：電影製作與發行資訊 (7欄) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="text-activator text-xs font-bold tracking-widest uppercase">PRODUCTION & RELEASE</span>
+                        <h2 class="text-3xl font-black text-white mt-1">電影資訊</h2>
+                    </div>
+
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 sm:p-8 divide-y divide-zinc-800/80">
+                        <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="text-zinc-400 text-sm font-medium">中文 / 英文片名</span>
+                            <span class="text-white font-semibold text-sm sm:text-right">懼裂 (The Substance)</span>
+                        </div>
+                        <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="text-zinc-400 text-sm font-medium">上映 / 首播日期</span>
+                            <span class="text-activator font-semibold text-sm sm:text-right">2024年5月19日（坎城影展全球首映）</span>
+                        </div>
+                        <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="text-zinc-400 text-sm font-medium">類型 / 片長</span>
+                            <span class="text-white font-semibold text-sm sm:text-right">恐怖電影 / 141 分鐘</span>
+                        </div>
+                        <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="text-zinc-400 text-sm font-medium">導演</span>
+                            <span class="text-white font-semibold text-sm sm:text-right">柯洛里·法吉特 (Coralie Fargeat)</span>
+                        </div>
+                        <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <span class="text-zinc-400 text-sm font-medium">製作國家</span>
+                            <span class="text-white font-semibold text-sm sm:text-right">法國、英國、美國</span>
+                        </div>
+                        <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-2">
+                            <span class="text-zinc-400 text-sm font-medium shrink-0">各地區發行商</span>
+                            <div class="text-white text-sm sm:text-right space-y-1">
+                                <div><span class="text-zinc-400">英國、美國：</span>MUBI</div>
+                                <div><span class="text-zinc-400">法國：</span>大都會電影出口公司</div>
+                                <div><span class="text-zinc-400">香港：</span>高先電影</div>
+                                <div><span class="text-zinc-400">台灣：</span>威望國際 (CATCHPLAY)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右側：電影配樂與插曲資訊 (5欄) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-crimson text-xs font-bold tracking-widest uppercase">SOUNDTRACK & SCORE</span>
+                        <h2 class="text-3xl font-black text-white mt-1">電影配樂與經典插曲</h2>
+                    </div>
+
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-5">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800">
+                            <div class="w-10 h-10 rounded-lg bg-activator/10 border border-activator/30 flex items-center justify-center text-activator shrink-0">
+                                <i class="fas fa-sliders-h"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold text-base">原創電影配樂</h3>
+                                <p class="text-sm text-zinc-300 mt-1">由英國電子音樂製作人兼作曲家 <span class="text-activator font-semibold">拉弗蒂 (Raffertie)</span> 操刀，以極具壓迫感的重低音與工業電子聲響塑造感官衝擊。</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-zinc-400">片中收錄重點曲目</h4>
+                            
+                            <div class="p-3.5 rounded-xl bg-zinc-900/60 border border-zinc-800/80 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-sm font-bold text-white">〈Pump It Up!〉</div>
+                                    <div class="text-xs text-zinc-400">DJ Endor（健美操節目熱血舞曲）</div>
+                                </div>
+                                <i class="fas fa-music text-zinc-600"></i>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-zinc-900/60 border border-zinc-800/80 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-sm font-bold text-white">〈At Last〉</div>
+                                    <div class="text-xs text-zinc-400">伊特·珍 (Etta James)</div>
+                                </div>
+                                <i class="fas fa-music text-zinc-600"></i>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-zinc-900/60 border border-zinc-800/80 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-sm font-bold text-white">〈Ugly and Vengeful〉</div>
+                                    <div class="text-xs text-zinc-400">安娜·馮·豪斯沃爾夫 (Anna von Hausswolff)</div>
+                                </div>
+                                <i class="fas fa-music text-zinc-600"></i>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-zinc-900/60 border border-zinc-800/80 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-sm font-bold text-white">《迷魂記》主題音樂 (Vertigo)</div>
+                                    <div class="text-xs text-zinc-400">伯納德·赫曼 (Bernard Herrmann)</div>
+                                </div>
+                                <i class="fas fa-compact-disc text-zinc-600"></i>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-zinc-900/60 border border-zinc-800/80 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-sm font-bold text-white">〈查拉圖斯特拉如是說〉</div>
+                                    <div class="text-xs text-zinc-400">理察·施特勞斯（致敬《2001太空漫遊》經典配樂）</div>
+                                </div>
+                                <i class="fas fa-compact-disc text-zinc-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-zinc-950 border-t border-zinc-900 py-10 text-center text-xs text-zinc-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-2">
+            <div class="font-display text-lg tracking-widest text-zinc-300">THE SUBSTANCE · 懼裂</div>
+            <p>REMEMBER YOU ARE ONE · 電影介紹與資訊展示專頁</p>
+        </div>
+    </footer>
+
+    <!-- 劇照燈箱 Modal (取代 alert，提供優雅的互動檢視體驗) -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-zinc-950/95 backdrop-blur-lg flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="relative max-w-5xl w-full bg-zinc-900 border border-zinc-700 rounded-2xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-zinc-950/80 text-white hover:text-activator border border-zinc-700 flex items-center justify-center transition">
+                <i class="fas fa-times text-lg"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="劇照放大檢視" class="w-full max-h-[75vh] object-contain bg-black">
+            <div class="p-4 sm:p-5 bg-zinc-900 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                    <h3 id="lightbox-title" class="text-white font-bold text-base"></h3>
+                    <p id="lightbox-desc" class="text-zinc-400 text-xs mt-0.5"></p>
+                </div>
+                <span class="text-xs font-mono text-activator">THE SUBSTANCE (2024)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript 互動與資料邏輯 -->
+    <script>
+        // 1. 行動版導覽選單切換
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 點擊選單項目後自動收起行動版選單
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. 預告片來源切換功能
+        function switchTrailer(videoId) {
+            const iframe = document.getElementById('trailer-iframe');
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+        }
+
+        // 3. 演員名單資料：前三位主演保留照片（套用指定之維基共享資源圖片網址），其餘九位以純文字呈現
+        const featuredCast = [
+            {
+                actor: "黛咪·摩爾",
+                enName: "Demi Moore",
+                role: "伊莉莎白·史巴克 (Elisabeth Sparkle)",
+                tag: "領銜主演",
+                realImg: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Demi_Moore_at_the_2026_Cannes_Film_Festival.jpg/250px-Demi_Moore_at_the_2026_Cannes_Film_Festival.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+                fallbackImg: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Demi_Moore_at_the_2026_Cannes_Film_Festival.jpg/500px-Demi_Moore_at_the_2026_Cannes_Film_Festival.jpg"
+            },
+            {
+                actor: "瑪格麗特·庫利",
+                enName: "Margaret Qualley",
+                role: "蘇 (Sue)",
+                tag: "領銜主演",
+                realImg: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg/250px-Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+                fallbackImg: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg/500px-Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg"
+            },
+            {
+                actor: "丹尼斯·奎德",
+                enName: "Dennis Quaid",
+                role: "哈維 (Harvey)",
+                tag: "主要演員",
+                realImg: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dennis_Quaid_by_Gage_Skidmore.jpg/250px-Dennis_Quaid_by_Gage_Skidmore.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+                fallbackImg: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dennis_Quaid_by_Gage_Skidmore.jpg/500px-Dennis_Quaid_by_Gage_Skidmore.jpg"
+            }
+        ];
+
+        const supportingCast = [
+            { actor: "愛德華·漢密爾頓·克拉克", enName: "Edward Hamilton Clark", role: "弗雷德 (Fred)" },
+            { actor: "戈爾·艾布拉姆斯", enName: "Gore Abrams", role: "奧利弗 (Oliver)" },
+            { actor: "克里斯蒂安·埃里克松", enName: "Christian Erickson", role: "餐廳里的男人" },
+            { actor: "羅賓·格里爾", enName: "Robin Greer", role: "男護士" },
+            { actor: "湯姆·莫頓", enName: "Tom Morton", role: "醫生" },
+            { actor: "雨果·迭戈·加西亞", enName: "Hugo Diego Garcia", role: "迭戈 (Diego)" },
+            { actor: "菲利普·舒勒", enName: "Phillip Schurer", role: "尖叫的男人" },
+            { actor: "約瑟夫·巴爾德拉瑪", enName: "Joseph Balderrama", role: "克雷格·西爾弗 (Craig Silver)" },
+            { actor: "揚·比恩", enName: "Yann Bean", role: "「完美物質」供貨商（配音）", isVoice: true }
+        ];
+
+        // 渲染三位主演照片卡片
+        const featuredCastGrid = document.getElementById('featured-cast-grid');
+        featuredCast.forEach((member, index) => {
+            const encodedText = encodeURIComponent(member.enName.replace(/\s+/g, '+'));
+            const placeholderUrl = `https://placehold.co/500x620/18181b/ccff00?text=${encodedText}`;
+            const badgeClass = index < 2 
+                ? 'bg-activator text-zinc-950 font-bold' 
+                : 'bg-crimson text-white font-bold';
+
+            const card = document.createElement('div');
+            card.className = 'group bg-zinc-950 border border-zinc-800/90 rounded-2xl overflow-hidden hover:border-activator/60 transition duration-300 flex flex-col shadow-xl';
+            card.innerHTML = `
+                <div class="relative aspect-[4/5] overflow-hidden bg-zinc-900">
+                    <img 
+                        src="${member.realImg}" 
+                        alt="${member.actor} 飾 ${member.role}"
+                        class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+                        onerror="if(this.src !== '${member.fallbackImg}'){ this.src='${member.fallbackImg}'; } else { this.onerror=null; this.src='${placeholderUrl}'; }"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent opacity-80"></div>
+                    <span class="absolute top-3 left-3 text-xs px-3 py-1 rounded-lg ${badgeClass} shadow">
+                        ${member.tag}
+                    </span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-white font-bold text-xl group-hover:text-activator transition">${member.actor}</h3>
+                        <p class="text-xs text-zinc-500 font-medium mt-0.5">${member.enName}</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-zinc-800/80">
+                        <span class="text-[11px] text-zinc-400 block">飾演角色</span>
+                        <span class="text-sm text-zinc-200 font-semibold">${member.role}</span>
+                    </div>
+                </div>
+            `;
+            featuredCastGrid.appendChild(card);
+        });
+
+        // 渲染其他演員純文字列表卡片 (無任何圖片)
+        const supportingCastGrid = document.getElementById('supporting-cast-grid');
+        supportingCast.forEach(member => {
+            const item = document.createElement('div');
+            item.className = 'bg-zinc-950/90 border border-zinc-800/80 hover:border-zinc-700 rounded-xl p-4 flex flex-col justify-between transition';
+            item.innerHTML = `
+                <div class="flex items-start justify-between gap-2">
+                    <div>
+                        <div class="text-white font-bold text-base">${member.actor}</div>
+                        <div class="text-xs text-zinc-500 mt-0.5">${member.enName}</div>
+                    </div>
+                    ${member.isVoice ? '<span class="text-[10px] px-2 py-0.5 rounded bg-zinc-800 text-activator border border-activator/30 shrink-0">配音</span>' : ''}
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-zinc-900 flex items-center justify-between text-xs">
+                    <span class="text-zinc-500">飾</span>
+                    <span class="text-zinc-300 font-medium text-right">${member.role}</span>
+                </div>
+            `;
+            supportingCastGrid.appendChild(item);
+        });
+
+        // 4. Gallery 劇照資料與渲染 (呈現電影極具辨識度的視覺元素與劇照)
+        const galleryItems = [
+            {
+                title: "好萊塢星光大道上的傳奇印記",
+                desc: "伊莉莎白·史巴克輝煌演藝生涯的象徵，也是全片宿命的起點與終點。",
+                url: "https://www.heavenraven.com/wp-content/uploads/2025/02/maxresdefault-1010x568.jpg",
+                fallback: "https://placehold.co/800x500/18181b/ccff00?text=ELISABETH+SPARKLE+%7C+WALK+OF+FAME"
+            },
+            {
+                title: "螢光黃綠色的「啟動劑」(ACTIVATOR)",
+                desc: "只需一次注射，便能釋放出更年輕、更完美的另一個自己。",
+                url: "https://megapx-assets.dcard.tw/images/63743e09-fdc7-401b-a96b-6fc0f046b8b4/640.webp",
+                fallback: "https://placehold.co/800x500/09090b/ccff00?text=ACTIVATOR+503+%7C+SINGLE+INJECTION"
+            },
+            {
+                title: "對稱美學與極簡白色浴室",
+                desc: "導演柯洛里·法吉特運用強烈幾何構圖與高飽和色彩，打造如手術室般的壓迫感。",
+                url: "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2024/10/11/0/30696698.jpg&x=0&y=0&sw=0&sh=0&exp=3600&w=930&nt=1",
+                fallback: "https://placehold.co/800x500/f4f4f5/18181b?text=CLINICAL+SYMMETRY+%7C+THE+BATHROOM"
+            },
+            {
+                title: "《Pump It Up!》新生代偶像誕生",
+                desc: "蘇以無可抵擋的青春魅力席捲電視螢幕，迅速取代昔日巨星地位。",
+                url: "https://image.tmdb.org/t/p/original/jocCWIF8YksHuTPhFUSxevz69Qm.jpg",
+                fallback: "https://placehold.co/800x500/e11d48/ffffff?text=PUMP+IT+UP+WITH+SUE"
+            },
+            {
+                title: "鏡像對視：母體與他體的拉扯",
+                desc: "共享同一份意識卻擁有截然不同的處境，嫉妒與厭惡在七日循環中滋長。",
+                url: "https://image.tmdb.org/t/p/original/b0itXhS69X33BvLi7uWjUZQs9MB.jpg",
+                fallback: "https://placehold.co/800x500/27272a/ccff00?text=REMEMBER+YOU+ARE+ONE"
+            },
+            {
+                title: "鮮黃大衣與好萊塢大道的孤影",
+                desc: "鮮明色彩對比冷酷的娛樂產業，諷刺外貌焦慮與年齡歧視。",
+                url: "https://image.tmdb.org/t/p/original/hEumuAQb5L4Nk0WKTpRjRkSgBea.jpg",
+                fallback: "https://placehold.co/800x500/eab308/09090b?text=HOLLYWOOD+BOULEVARD"
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        galleryItems.forEach(item => {
+            const div = document.createElement('div');
+            div.className = 'group relative rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 cursor-pointer aspect-[16/10] shadow-lg';
+            div.onclick = () => openLightbox(item.url, item.fallback, item.title, item.desc);
+            div.innerHTML = `
+                <img 
+                    src="${item.url}" 
+                    alt="${item.title}" 
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                    onerror="this.onerror=null; this.src='${item.fallback}';"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/30 to-transparent opacity-70 group-hover:opacity-90 transition"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-5">
+                    <h3 class="text-white font-bold text-base group-hover:text-activator transition">${item.title}</h3>
+                    <p class="text-zinc-300 text-xs mt-1 line-clamp-2">${item.desc}</p>
+                </div>
+                <div class="absolute top-3 right-3 w-8 h-8 rounded-full bg-zinc-950/70 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                    <i class="fas fa-expand-alt text-xs"></i>
+                </div>
+            `;
+            galleryGrid.appendChild(div);
+        });
+
+        // 5. 燈箱檢視邏輯
+        function openLightbox(url, fallback, title, desc) {
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            img.onerror = function() {
+                this.onerror = null;
+                this.src = fallback;
+            };
+            img.src = url;
+            document.getElementById('lightbox-title').textContent = title;
+            document.getElementById('lightbox-desc').textContent = desc;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // 支援 ESC 鍵關閉燈箱
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
+</body>
+</html>
